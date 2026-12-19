@@ -56,7 +56,7 @@ tracing-subscriber = { version = "0.3.23", features = ["env-filter"] }
 
 # Temporal Rust SDK (pinned git revision)
 temporalio-sdk = { git = "https://github.com/temporalio/sdk-core", rev = "71a5caa57118848bd60843dd7fa867ed73704108", package = "temporalio-sdk" }
-temporalio-sdk-core = { git = "https://github.com/temporalio/sdk-core", rev = "71a5caa57118848bd60843dd7fa867ed73704108", package = "temporalio-sdk-core" }
+temporalio-sdk-core = { git = "https://github.com/temporalio/sdk-core", rev = "2499b55fbbf8b31154a28392139d136750e2a12c", package = "temporalio-sdk-core" }
 temporalio-common = { git = "https://github.com/temporalio/sdk-core", rev = "71a5caa57118848bd60843dd7fa867ed73704108", package = "temporalio-common" }
 temporalio-client = { git = "https://github.com/temporalio/sdk-core", rev = "71a5caa57118848bd60843dd7fa867ed73704108", package = "temporalio-client" }
 
